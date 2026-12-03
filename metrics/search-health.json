@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-30T07:31:39.408Z",
+  "checkedAt": "2026-12-03T07:38:56.290Z",
   "indexed": {
     "/": true,
     "/bold-text/": true,
@@ -68,7 +68,7 @@
     "/es/letras-para-whatsapp/": true,
     "/es/letras-para-nick/": true,
     "/es/simbolos/": true,
-    "/es/simbolos-de-corazon/": false,
+    "/es/simbolos-de-corazon/": true,
     "/es/simbolos-de-estrella/": true,
     "/es/caracter-invisible/": true,
     "/pt/": true,
@@ -102,6 +102,11 @@
       "end": "2026-11-27",
       "impressions": 1205,
       "clicks": 2
+    },
+    {
+      "end": "2026-11-30",
+      "impressions": 1620,
+      "clicks": 5
     }
   ]
 }
