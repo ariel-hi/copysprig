@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07T07:31:19.715Z",
+  "checkedAt": "2026-12-10T07:33:11.590Z",
   "indexed": {
     "/": true,
     "/bold-text/": true,
@@ -112,6 +112,11 @@
       "end": "2026-12-04",
       "impressions": 1873,
       "clicks": 8
+    },
+    {
+      "end": "2026-12-07",
+      "impressions": 1823,
+      "clicks": 6
     }
   ]
 }
